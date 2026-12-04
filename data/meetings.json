@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-25T14:18:13.730Z",
+  "updated": "2026-12-04T05:52:00.389Z",
   "boards": {
     "wsesu": {
       "allUrl": "https://drive.google.com/drive/folders/1dJq4eCztlJAaDPrj7cxAwZrdbaNZoEEn",
@@ -34,17 +34,6 @@
       "allUrl": "https://drive.google.com/drive/folders/1fODyUf3poSDOD80mh6FbR-_TxpDsMKCJ",
       "meetings": [
         {
-          "date": "2026-12-01",
-          "label": "Meeting",
-          "folderUrl": "https://drive.google.com/drive/folders/1RdjkwY94zIqWSEZt2F3DFfrOSqnZ30fS",
-          "agendaUrl": "https://drive.google.com/file/d/1Ik71akq7Ci0uCIKtc6QS-gooUFFexB0b/view?usp=drive_web",
-          "details": {
-            "time": "6:00 pm",
-            "place": "Hartland Elementary School (97 Martinsville Rd, Hartland) and Google Meet",
-            "meetUrl": "https://meet.google.com/mvf-nrpr-xww"
-          }
-        },
-        {
           "date": "2027-02-02",
           "label": "Meeting",
           "folderUrl": "https://drive.google.com/drive/folders/1MuyEqV1kyOqUERsZezEj9pH68G-beuS5",
@@ -76,7 +65,7 @@
           "date": "2026-12-07",
           "label": "Meeting at ABS",
           "folderUrl": "https://drive.google.com/drive/folders/1L8dB1nuurHO7a-F8Z5xYuK164TnUlqIG",
-          "agendaUrl": ""
+          "agendaUrl": "https://drive.google.com/file/d/18Zpk-YrLB3FgYeN0K5ARtM-X21JyjVf6/view?usp=drive_web"
         },
         {
           "date": "2027-01-04",
