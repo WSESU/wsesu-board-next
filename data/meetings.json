@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T05:52:00.389Z",
+  "updated": "2026-12-04T14:42:05.883Z",
   "boards": {
     "wsesu": {
       "allUrl": "https://drive.google.com/drive/folders/1dJq4eCztlJAaDPrj7cxAwZrdbaNZoEEn",
@@ -88,7 +88,12 @@
           "date": "2026-12-08",
           "label": "Meeting",
           "folderUrl": "https://drive.google.com/drive/folders/1jTw6yP7iAbS0jhzj0pnBACBS5VX67NWM",
-          "agendaUrl": ""
+          "agendaUrl": "https://drive.google.com/file/d/1LsWLxSFzxxnz4flwyneR2SFfYT3jC1Zd/view?usp=drive_web",
+          "details": {
+            "time": "6:30 p.m.",
+            "place": "Weathersfield School Music Room and Google Meet",
+            "meetUrl": "https://meet.google.com/vnf-sxnu-xoq"
+          }
         },
         {
           "date": "2027-01-12",
