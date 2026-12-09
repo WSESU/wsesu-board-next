@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T13:13:49.431Z",
+  "updated": "2026-12-09T07:53:47.404Z",
   "boards": {
     "wsesu": {
       "allUrl": "https://drive.google.com/drive/folders/1dJq4eCztlJAaDPrj7cxAwZrdbaNZoEEn",
@@ -50,12 +50,6 @@
     "mount-ascutney": {
       "allUrl": "https://drive.google.com/drive/folders/1dDNGUGvJ406_huug0WaYWuCHuGtObVhq",
       "meetings": [
-        {
-          "date": "2026-12-07",
-          "label": "Meeting at ABS",
-          "folderUrl": "https://drive.google.com/drive/folders/1L8dB1nuurHO7a-F8Z5xYuK164TnUlqIG",
-          "agendaUrl": "https://drive.google.com/file/d/18Zpk-YrLB3FgYeN0K5ARtM-X21JyjVf6/view?usp=drive_web"
-        },
         {
           "date": "2027-01-04",
           "label": "Meeting at Windsor School",
