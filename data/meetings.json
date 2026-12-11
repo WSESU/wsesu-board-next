@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T11:32:06.233Z",
+  "updated": "2026-12-11T04:43:21.455Z",
   "boards": {
     "wsesu": {
       "allUrl": "https://drive.google.com/drive/folders/1dJq4eCztlJAaDPrj7cxAwZrdbaNZoEEn",
@@ -8,7 +8,12 @@
           "date": "2026-12-14",
           "label": "Meeting",
           "folderUrl": "https://drive.google.com/drive/folders/1k25JxZPyAbGUeurl-PR2et1yHWURnMP_",
-          "agendaUrl": ""
+          "agendaUrl": "https://drive.google.com/file/d/1nniRHC3i_vaaehpa94gJcyG-WCWbWyFt/view?usp=drive_web",
+          "details": {
+            "time": "6:00 pm",
+            "place": "Google Meet and WSESU Central Office Conference Room (Windsor House, 54 Main St, 2nd Floor, Windsor, VT)",
+            "meetUrl": "https://meet.google.com/tvc-fnwd-xny"
+          }
         },
         {
           "date": "2027-01-25",
