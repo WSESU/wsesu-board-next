@@ -15,7 +15,8 @@ embed's inline style needs `position:static`.
 - `scripts/fetch-meetings.mjs` reads each board's public Drive meetings folder (Drive's
   `embeddedfolderview` page, no login or API key) and writes `data/meetings.json`.
   The Action in `.github/workflows/sync.yml` runs it every 30 minutes and commits changes.
-- Clerks keep one subfolder per meeting named `YYYY-MM-DD ...`. The agenda is a file in it with
+- Clerks keep one subfolder per meeting named `YYYY-MM-DD ...` (a missing leading zero, as in
+  `2027-01-5`, is accepted; a folder that starts like a date but won't parse is logged as skipped). The agenda is a file in it with
   "Agenda" in the name and no "DRAFT".
 - Time, place and Google Meet link come only from the posted agenda PDF (`pdftotext`), and only when
   the Date printed on it matches the folder date. Before an agenda is posted, none are shown.

@@ -103,12 +103,26 @@ function nyDate(d) {
   return new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(d); // YYYY-MM-DD
 }
 
+// "2027-01-05 Meeting" -> ['2027-01-05', 'Meeting']. Clerks sometimes drop a leading zero
+// ("2027-01-5 Meeting"), so one-digit months and days are padded rather than skipped.
+export function folderDate(name) {
+  const m = /^(\d{4})-(\d{1,2})-(\d{1,2})(?!\d)[\s_-]*(.*)$/.exec(name);
+  if (!m) return null;
+  const [y, mo, d] = [Number(m[1]), Number(m[2]), Number(m[3])];
+  const dt = new Date(Date.UTC(y, mo - 1, d));
+  if (dt.getUTCMonth() !== mo - 1 || dt.getUTCDate() !== d) return null; // e.g. 2027-02-30
+  return [null, `${m[1]}-${String(mo).padStart(2, '0')}-${String(d).padStart(2, '0')}`, m[4]];
+}
+
 async function board(folderId) {
   const yesterday = nyDate(new Date(Date.now() - 86400000)); // margin for a late run; the page filters to today
   const meetings = (await list(folderId))
     .filter((e) => e.url.includes('/folders/'))
-    .map((e) => ({ e, m: /^(\d{4}-\d{2}-\d{2})[\s_-]*(.*)$/.exec(e.name) }))
-    .filter(({ m }) => m && m[1] >= yesterday)
+    .map((e) => ({ e, m: folderDate(e.name) }))
+    .filter(({ e, m }) => {
+      if (!m && /^\d{4}-\d/.test(e.name)) console.log(`  skipped folder "${e.name}": not a YYYY-MM-DD date`);
+      return m && m[1] >= yesterday;
+    })
     .sort((a, b) => a.m[1].localeCompare(b.m[1]))
     .slice(0, KEEP);
   const result = [];
