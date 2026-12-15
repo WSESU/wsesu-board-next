@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T06:31:16.639Z",
+  "updated": "2026-12-15T20:30:18.045Z",
   "boards": {
     "wsesu": {
       "allUrl": "https://drive.google.com/drive/folders/1dJq4eCztlJAaDPrj7cxAwZrdbaNZoEEn",
@@ -38,6 +38,12 @@
     "hartland": {
       "allUrl": "https://drive.google.com/drive/folders/1fODyUf3poSDOD80mh6FbR-_TxpDsMKCJ",
       "meetings": [
+        {
+          "date": "2027-01-05",
+          "label": "Meeting",
+          "folderUrl": "https://drive.google.com/drive/folders/1GTlh2v0dxPELfzmkmgaq5LZPe0GsitiB",
+          "agendaUrl": ""
+        },
         {
           "date": "2027-02-02",
           "label": "Meeting",
