@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T13:45:06.276Z",
+  "updated": "2026-12-18T17:52:15.350Z",
   "boards": {
     "wsesu": {
       "allUrl": "https://drive.google.com/drive/folders/1dJq4eCztlJAaDPrj7cxAwZrdbaNZoEEn",
@@ -31,7 +31,12 @@
           "date": "2027-01-05",
           "label": "Meeting",
           "folderUrl": "https://drive.google.com/drive/folders/1GTlh2v0dxPELfzmkmgaq5LZPe0GsitiB",
-          "agendaUrl": ""
+          "agendaUrl": "https://drive.google.com/file/d/1XMDqSDNeUpo17bk-Pf0hdah4nBtUIjfV/view?usp=drive_web",
+          "details": {
+            "time": "6:00 pm",
+            "place": "Hartland Elementary School (97 Martinsville Rd, Hartland) and Google Meet",
+            "meetUrl": "https://meet.google.com/mvf-nrpr-xww"
+          }
         },
         {
           "date": "2027-02-02",
@@ -54,7 +59,12 @@
           "date": "2027-01-04",
           "label": "Meeting at Windsor School",
           "folderUrl": "https://drive.google.com/drive/folders/1gcfUFMJmTz0eCUFOIiIFdUQJxM5GdNTd",
-          "agendaUrl": ""
+          "agendaUrl": "https://drive.google.com/file/d/1AxjoqnFHDPuKrHNAjIlLmTjYx23Fvg08/view?usp=drive_web",
+          "details": {
+            "time": "6:30 p.m.",
+            "place": "Google Meet and Windsor School",
+            "meetUrl": "https://meet.google.com/ajx-dqan-xxs"
+          }
         },
         {
           "date": "2027-02-01",
